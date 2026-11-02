@@ -1,4 +1,4 @@
-# Mini-Courier Planner
+# Mini Courier Planner
 
 **Name:** Suhani Yadav
 **Roll No:** 2501410032
