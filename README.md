@@ -30,6 +30,9 @@ courier_planner/
 ├── routing.py               # Dijkstra's shortest path solver and Nearest-Neighbor TSP route planner
 ├── speed_test.py            # Multi-scale performance benchmarking and matplotlib runtime chart generator
 ├── runtime_comparison.png   # Auto-generated runtime comparison graph across dataset sizes
+├── screenshots/             # Terminal execution screenshots of running app.py
+│   ├── execution_output_1.png
+│   └── execution_output_2.png
 └── README.md                # Complete project documentation, sample trace, and viva guide
 ```
 
@@ -171,6 +174,20 @@ P107(4kg,35pt)  |   0   0  25  45  45  70  70  85  95 115 125 140 150 155 165 18
   * **Leg 3:** `Cyber_Hub` to `Golf_Course` (`6 km`) | Via: `[Cyber_Hub -> Golf_Course]`
   * **Leg 4:** `Golf_Course` to `Depot` (`13 km`) | Via: `[Golf_Course -> Cyber_Hub -> Sector_14 -> Depot]`
 * **Total Round-Trip Distance:** `26 km`
+
+### F. Execution Output & Runtime Chart Screenshots
+
+**Terminal Output — Part 1 (City Map, Incoming Parcels, Merge Sort & 0/1 Knapsack DP Table):**
+
+![Execution Output Part 1](screenshots/execution_output_1.png)
+
+**Terminal Output — Part 2 (Truck Loading Plan, Dijkstra Shortest Paths, TSP Route & Speed Test):**
+
+![Execution Output Part 2](screenshots/execution_output_2.png)
+
+**Runtime Comparison Chart (`runtime_comparison.png`):**
+
+![Runtime Comparison Chart](runtime_comparison.png)
 
 ---
 
