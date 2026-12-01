@@ -191,13 +191,3 @@ P107(4kg,35pt)  |   0   0  25  45  45  70  70  85  95 115 125 140 150 155 165 18
 
 ---
 
-## 7. Viva & Demonstration Preparation Notes
-
-1. **Why use 0/1 Knapsack instead of Fractional Knapsack?**  
-   Couriers cannot split a physical box into fractions. Fractional Knapsack (Greedy by value/weight ratio) fails to guarantee the optimal integer combination, whereas 0/1 Knapsack Dynamic Programming guarantees the maximum possible priority score within the weight limit.
-2. **Why sort parcels before running 0/1 Knapsack if Knapsack maximizes `priority_score`?**  
-   Notice in the DP table above that two combinations (`{P104, P102, P106, P101}` and `{P102, P106, P105}`) tie at `180` points for `15 kg`. Because the parcels are sorted by `hours_left` first, earlier-deadline parcels appear in earlier rows and are favored during backtracking, while also keeping deferred parcels ranked for the next dispatch.
-3. **Why run Dijkstra before Nearest-Neighbor TSP?**  
-   Real city maps do not have direct roads between every pair of stops. Dijkstra computes the true shortest path across intermediate roads (for example, `Depot -> Sector_14 -> Cyber_Hub` = `7 km` instead of the direct `8 km` road) before Nearest-Neighbor chooses the next stop.
-4. **Why is Nearest-Neighbor TSP an approximation algorithm?**  
-   Because it makes locally greedy choices at each step without looking ahead, it runs in fast $O(k^2)$ polynomial time instead of $O(k!)$ exponential time, trading guaranteed global optimality for real-time speed.
