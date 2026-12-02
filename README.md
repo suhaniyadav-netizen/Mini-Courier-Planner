@@ -1,8 +1,8 @@
 # Mini Courier Planner
 
-**Name:** Suhani Yadav
-**Roll No:** 2501410032
-**Course:** Design & Analysis of Algorithms (`ETCCDA302`)  
+**Name:** Suhani Yadav <br>
+**Roll No:** 2501410032 <br> 
+**Course:** Design & Analysis of Algorithms (`ETCCDA302`)  <br>
 **Programme:** B.Tech Computer Science & Engineering (Cyber Security)  
 
 
